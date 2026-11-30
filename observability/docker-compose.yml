@@ -57,7 +57,7 @@ services:
   # Application logs. Receives OTLP logs from the collector on its native
   # /otlp endpoint; Grafana queries it (LogQL) alongside metrics and traces.
   loki:
-    image: grafana/loki:${OBSERVABILITY_LOKI_VERSION:-3.7.10}
+    image: grafana/loki:${OBSERVABILITY_LOKI_VERSION:-3.7.11}
     container_name: nb-loki
     command: ["-config.file=/etc/loki/loki.yaml"]
     # Same reason as tempo above: root-owned named volume, non-root process.
@@ -73,7 +73,7 @@ services:
   # Receives alerts from Prometheus (alert-rules.yml), groups/dedupes them and
   # routes them to a receiver (alertmanager.yml).
   alertmanager:
-    image: prom/alertmanager:${OBSERVABILITY_ALERTMANAGER_VERSION:-v0.35.0}
+    image: prom/alertmanager:${OBSERVABILITY_ALERTMANAGER_VERSION:-v0.35.1}
     container_name: nb-alertmanager
     command:
       - --config.file=/etc/alertmanager/alertmanager.yml

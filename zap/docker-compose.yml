@@ -4,7 +4,7 @@ services:
   # zap-api-scan.py) depending on the make target, so the actual command is
   # supplied by `docker compose run` in zap/Makefile instead.
   zap:
-    image: zaproxy/zap-stable:${ZAP_VERSION:-2.17.0}
+    image: zaproxy/zap-stable:${ZAP_VERSION:-2.17.1}
     working_dir: /zap/wrk
     volumes:
       # ZAP's scan scripts always write reports under their own working
