@@ -40,7 +40,7 @@ services:
       - apps-network
 
   tempo:
-    image: grafana/tempo:${OBSERVABILITY_TEMPO_VERSION:-2.10.10}
+    image: grafana/tempo:${OBSERVABILITY_TEMPO_VERSION:-2.10.11}
     container_name: nb-tempo
     command: ["-config.file=/etc/tempo/tempo.yaml"]
     # Named volumes are created root-owned but Tempo runs as a non-root
