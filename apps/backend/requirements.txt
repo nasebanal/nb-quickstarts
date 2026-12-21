@@ -22,5 +22,5 @@ mcp==1.30.0
 opentelemetry-sdk~=1.46.2
 opentelemetry-exporter-otlp-proto-http~=1.46.2
 # `~=0.66b0` would allow any 0.x, so the beta series is bounded by hand.
-opentelemetry-instrumentation-fastapi>=0.66b0,<0.67
-opentelemetry-instrumentation-sqlalchemy>=0.66b0,<0.67
+opentelemetry-instrumentation-fastapi>=0.67b0,<0.68
+opentelemetry-instrumentation-sqlalchemy>=0.67b0,<0.68
