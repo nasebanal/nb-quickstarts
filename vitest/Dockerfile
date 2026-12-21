@@ -5,7 +5,7 @@
 # the volume stale). The source is bind-mounted, so there is no `COPY . .`
 # either - copying it would give every code edit a new image ID and leave the
 # previous image behind as an untagged (<none>) image.
-FROM node:22.23-slim
+FROM node:22.24-slim
 
 # Same npm pin and reason as apps/frontend/Dockerfile (the bundled npm trips
 # on this project's dependency graph).
